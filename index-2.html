@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Video &amp; Creator Tools Compared (2026) — Pricing &amp; Commercial Rights</title>
+  <meta name="description" content="Compare 2026 AI video generators, voice tools, and shorts clippers side by side." />
+  <meta name="impact-site-verification" value="8525e2e8-dde7-4255-b7b3-0be8e8d87da7" />
+  <link rel="canonical" href="https://mustoyk2-ctrl.github.io/ai-video-tools/" />
+  <meta property="og:title" content="AI Video &amp; Creator Tools Compared (2026) — Pricing &amp; Commercial Rights" />
+  <meta property="og:description" content="2026 pricing, free-plan watermark rules, and commercial rights for AI video, shorts, and voice tools." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mustoyk2-ctrl.github.io/ai-video-tools/" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121931;
+      --surface-2: #192344;
+      --text: #eef2ff;
+      --muted: #9aa7c7;
+      --accent: #6ee7b7;
+      --accent-2: #60a5fa;
+      --border: rgba(255,255,255,0.1);
+      --warn: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 20px 18px 64px; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(110, 231, 183, 0.14);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .lang-switcher {
+      display: flex;
+      gap: 4px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 3px;
+      border-radius: 10px;
+    }
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 5px 10px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent-2);
+      color: #061224;
+    }
+    header { padding: 24px 0 20px; }
+    h1 { font-size: clamp(24px, 4vw, 36px); line-height: 1.22; margin: 0 0 10px; }
+    .lead { color: var(--muted); font-size: 15px; margin: 0; line-height: 1.5; }
+    
+    .calc-box {
+      background: linear-gradient(135deg, var(--surface), var(--surface-2));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin: 20px 0;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: center;
+    }
+    .calc-box h2 { margin: 0 0 6px; font-size: 17px; }
+    .calc-box p { margin: 0; color: var(--muted); font-size: 13px; }
+    .calc-result {
+      text-align: right;
+      background: rgba(96, 165, 250, 0.12);
+      border: 1px solid rgba(96, 165, 250, 0.3);
+      padding: 10px 14px;
+      border-radius: 12px;
+    }
+    .calc-result strong { display: block; color: var(--accent-2); font-size: 16px; }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tab {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 7px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .tab.active {
+      background: var(--accent);
+      color: #07131a;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+    .search {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 9px;
+      font-size: 13px;
+      width: 100%;
+      max-width: 220px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 720px; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); font-size: 13px; }
+    th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; }
+    .tool-name { font-weight: 700; font-size: 14px; display: block; }
+    .tool-cat { font-size: 11px; color: var(--muted); }
+    .pill {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .pill-ok { background: rgba(110, 231, 183, 0.15); color: var(--accent); }
+    .pill-warn { background: rgba(251, 191, 36, 0.15); color: var(--warn); }
+    .cta {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 7px;
+      background: var(--accent-2);
+      color: #061224;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .faq { margin-top: 32px; display: grid; gap: 12px; }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; color: var(--muted); font-size: 13px; }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 650px) {
+      .calc-box { grid-template-columns: 1fr; }
+      .calc-result { text-align: left; }
+      .search { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <span class="badge" id="badgeText">Updated December 2026</span>
+      <div class="lang-switcher">
+        <button class="lang-btn" id="btnKo" onclick="setLang('ko')">🇰🇷 한국어</button>
+        <button class="lang-btn active" id="btnEn" onclick="setLang('en')">🇺🇸 English</button>
+      </div>
+    </div>
+
+    <header>
+      <h1 id="heroTitle">AI Video &amp; Creator Tools Compared</h1>
+      <p class="lead" id="heroLead">
+        Side-by-side comparison of real 2026 pricing, free-plan watermark rules, and commercial rights for YouTube Shorts, Reels, and client video production.
+      </p>
+    </header>
+
+    <div class="calc-box">
+      <div>
+        <h2 id="calcTitle">🎬 Monthly Video Volume Estimator</h2>
+        <p id="calcDesc">
+          How many AI clips do you need per month?
+          <strong id="clipLabel" style="color: var(--text); margin-left: 6px;">30 clips / month</strong>
+        </p>
+        <input id="clipSlider" type="range" min="10" max="150" step="10" value="30" style="width: 100%; max-width: 320px; margin-top: 10px;" />
+      </div>
+      <div class="calc-result">
+        <span style="font-size: 11px; color: var(--muted);" id="calcResultLabel">Best Entry Match</span>
+        <strong id="bestMatch">Kling AI Standard ($8.80/mo)</strong>
+        <span id="bestNote" style="font-size: 11px; color: var(--muted);">660 credits · Lowest entry price</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="tabs" id="categoryTabs">
+        <button class="tab active" data-cat="all" id="tabAll">All Tools</button>
+        <button class="tab" data-cat="video" id="tabVideo">AI Video Gen</button>
+        <button class="tab" data-cat="shorts" id="tabShorts">Shorts &amp; Editing</button>
+        <button class="tab" data-cat="voice" id="tabVoice">AI Voice</button>
+      </div>
+      <input class="search" id="searchInput" type="search" placeholder="Search tool or feature..." />
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th id="thTool">Tool</th>
+            <th id="thPrice">Entry Paid Plan</th>
+            <th id="thFree">Free Plan</th>
+            <th id="thWatermark">Watermark Removed</th>
+            <th id="thCommercial">Commercial Rights</th>
+            <th id="thBest">Best For</th>
+            <th id="thLink">Link</th>
+          </tr>
+        </thead>
+        <tbody id="toolRows"></tbody>
+      </table>
+    </div>
+
+    <section class="faq">
+      <div class="faq-item">
+        <h3 id="faq1Q">Can I use free AI video clips for commercial YouTube or client work?</h3>
+        <p id="faq1A">Most platforms restrict free-plan outputs. Runway allows commercial use on its free plan (with a Runway watermark), whereas Kling AI, Higgsfield, and HeyGen require a paid subscription for commercial rights and watermark removal.</p>
+      </div>
+      <div class="faq-item">
+        <h3 id="faq2Q">Which tool is cheapest for testing AI Shorts without a watermark?</h3>
+        <p id="faq2A">Kling AI Standard starts at $8.80/month ($6.99 first month) with 660 credits and removes the watermark. Runway Standard is $15/month ($12 billed yearly) with 625 credits.</p>
+      </div>
+      <div class="faq-item">
+        <h3 id="faq3Q">Which tools work best for faceless YouTube &amp; Shorts workflows?</h3>
+        <p id="faq3A">Creators commonly pair ElevenLabs ($22/mo Creator) for natural voiceovers with OpusClip for clipping long videos into Shorts, or Runway/Kling/Higgsfield for B-roll generation.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span id="footerText">Disclaimer: Pricing and terms are checked against public vendor pages as of December 2026 and may change. Some outbound links may be affiliate links that earn a commission at no extra cost to you.</span>
+    </footer>
+  </div>
+
+  <script>
+    let currentLang = 'en';
+
+    const textContent = {
+      ko: {
+        badge: "2026 최신 기준 (Updated Dec 2026)",
+        heroTitle: "AI 영상·콘텐츠 툴 가격 & 상업이용 비교",
+        heroLead: "유튜브 쇼츠, 릴스, 외주 영상 제작에 꼭 필요한 2026년 AI 툴 요금제·워터마크 정책·상업적 이용 권리를 한눈에 비교하세요.",
+        calcTitle: "🎬 월간 영상 제작량 맞춤 계산기",
+        calcDesc: "한 달에 만들려는 AI 영상 클립 수는?",
+        clipUnit: "개 / 월",
+        calcResultLabel: "추천 1순위 가성비 플랜",
+        tabAll: "전체 툴",
+        tabVideo: "AI 영상 생성",
+        tabShorts: "쇼츠 자동편집",
+        tabVoice: "AI 음성·더빙",
+        searchPlaceholder: "툴 이름 또는 기능 검색...",
+        thTool: "툴 이름",
+        thPrice: "시작 요금제",
+        thFree: "무료 플랜",
+        thWatermark: "워터마크 제거",
+        thCommercial: "상업적 이용",
+        thBest: "추천 용도",
+        thLink: "플랜 보기",
+        btnView: "플랜 보기",
+        faq1Q: "Q. 무료로 생성한 AI 영상을 유튜브 쇼츠로 수익화해도 되나요?",
+        faq1A: "대부분의 플랫폼이 무료 플랜의 상업적 이용을 제한합니다. Runway는 무료 플랜도 상업 이용이 허용(워터마크 포함)되지만, Kling AI·Higgsfield·HeyGen 등은 유료 구독자에게만 워터마크 제거와 상업적 권리를 부여합니다.",
+        faq2Q: "Q. 워터마크 없이 쇼츠 만들기 가장 저렴한 툴은?",
+        faq2A: "Kling AI Standard 플랜이 첫 달 $6.99(이후 $8.80/월)로 가장 저렴하게 워터마크 없는 고화질 클립(660크레딧)을 제공합니다. Runway Standard는 월 $15(연 결제 시 $12)입니다.",
+        faq3Q: "Q. 얼굴 안 나오는 유튜브(Faceless) 추천 조합은?",
+        faq3A: "자연스러운 한국어/영어 음성을 생성하는 ElevenLabs($5~$22/월)와 긴 영상을 자동으로 쇼츠로 잘라주는 OpusClip, 그리고 배경 영상을 생성하는 Runway나 Kling 조합이 가장 널리 쓰입니다.",
+        footerText: "안내: 본 비교표는 2026년 12월 기준 각 공식 홈페이지 요금제 정책을 기반으로 작성되었습니다. 본 페이지의 일부 링크는 파트너 제휴 링크로, 추가 비용 없이 소정의 커미션을 제공받을 수 있습니다."
+      },
+      en: {
+        badge: "Updated December 2026",
+        heroTitle: "AI Video & Creator Tools Compared",
+        heroLead: "Side-by-side comparison of real 2026 pricing, free-plan watermark rules, and commercial rights for YouTube Shorts, Reels, and client video production.",
+        calcTitle: "🎬 Monthly Video Volume Estimator",
+        calcDesc: "How many AI clips do you need per month?",
+        clipUnit: "clips / month",
+        calcResultLabel: "Best Entry Match",
+        tabAll: "All Tools",
+        tabVideo: "AI Video Gen",
+        tabShorts: "Shorts & Editing",
+        tabVoice: "AI Voice",
+        searchPlaceholder: "Search tool or feature...",
+        thTool: "Tool",
+        thPrice: "Entry Paid Plan",
+        thFree: "Free Plan",
+        thWatermark: "Watermark Removed",
+        thCommercial: "Commercial Rights",
+        thBest: "Best For",
+        thLink: "Link",
+        btnView: "View Plan",
+        faq1Q: "Can I use free AI video clips for commercial YouTube or client work?",
+        faq1A: "Most platforms restrict free-plan outputs. Runway allows commercial use on its free plan (with a Runway watermark), whereas Kling AI, Higgsfield, and HeyGen require a paid subscription for commercial rights and watermark removal.",
+        faq2Q: "Which tool is cheapest for testing AI Shorts without a watermark?",
+        faq2A: "Kling AI Standard starts at $8.80/month ($6.99 first month) with 660 credits and removes the watermark. Runway Standard is $15/month ($12 billed yearly) with 625 credits.",
+        faq3Q: "Which tools work best for faceless YouTube & Shorts workflows?",
+        faq3A: "Creators commonly pair ElevenLabs ($22/mo Creator) for natural voiceovers with OpusClip for clipping long videos into Shorts, or Runway/Kling/Higgsfield for B-roll generation.",
+        footerText: "Disclaimer: Pricing and terms are checked against public vendor pages as of December 2026 and may change. Some outbound links may be affiliate links that earn a commission at no extra cost to you."
+      }
+    };
+
+    const toolsData = [
+      {
+        name: "Kling AI",
+        category: "video",
+        cat_ko: "AI 비디오 생성",
+        cat_en: "AI Video Gen",
+        price_ko: "월 $8.80 (첫 달 $6.99)",
+        price_en: "$8.80/mo ($6.99 1st mo)",
+        free_ko: "기본 무료 (기능 제한)",
+        free_en: "Basic ($0, limited)",
+        watermark_ko: "Standard 이상 ($8.80)",
+        watermark_en: "Standard+ ($8.80)",
+        commercial_ko: "유료 플랜 (Standard+)",
+        commercial_en: "Paid plans (Standard+)",
+        commercialOk: true,
+        best_ko: "가장 저렴한 유료 AI 비디오",
+        best_en: "Lowest-cost paid AI video",
+        url: "https://klingai.com"
+      },
+      {
+        name: "Runway",
+        category: "video",
+        cat_ko: "AI 비디오 (Gen-4.5)",
+        cat_en: "AI Video (Gen-4.5)",
+        price_ko: "월 $15 (연 결제 시 $12)",
+        price_en: "$15/mo ($12 yearly)",
+        free_ko: "1회성 125 크레딧",
+        free_en: "125 one-time credits",
+        watermark_ko: "Standard 이상 ($15)",
+        watermark_en: "Standard+ ($15)",
+        commercial_ko: "모든 플랜 (무료 포함)",
+        commercial_en: "All plans (incl. Free)",
+        commercialOk: true,
+        best_ko: "업계 최고 품질 & 명확한 저작권",
+        best_en: "Industry standard & clean rights",
+        url: "https://runwayml.com/pricing"
+      },
+      {
+        name: "Higgsfield AI",
+        category: "video",
+        cat_ko: "통합 멀티모델 비디오",
+        cat_en: "Multi-Model Video",
+        price_ko: "월 $19 (Starter, 270크레딧)",
+        price_en: "$19/mo (Starter, 270 cr)",
+        free_ko: "0 크레딧 (모델 체험용)",
+        free_en: "0 cr (testing only)",
+        watermark_ko: "유료 플랜 ($19+)",
+        watermark_en: "Paid plans ($19+)",
+        commercial_ko: "유료 플랜 (Starter+)",
+        commercial_en: "Paid plans (Starter+)",
+        commercialOk: true,
+        best_ko: "Kling·Seedance·Veo 한곳에서",
+        best_en: "Kling + Seedance + Veo in one",
+        url: "https://higgsfield.ai?fpr=haghyeon-e4fc8c"
+      },
+      {
+        name: "OpusClip",
+        category: "shorts",
+        cat_ko: "쇼츠 자동 분할 편집",
+        cat_en: "Long-to-Shorts AI",
+        price_ko: "Essential / Pro 플랜",
+        price_en: "Essential / Pro plans",
+        free_ko: "무료 체험 크레딧",
+        free_en: "Free trial credits",
+        watermark_ko: "유료 플랜",
+        watermark_en: "Paid plans",
+        commercial_ko: "유료 플랜",
+        commercial_en: "Paid plans",
+        commercialOk: true,
+        best_ko: "긴 유튜브 영상 → 쇼츠 자동 제작",
+        best_en: "Long video → Shorts/Reels",
+        url: "https://www.opus.pro/pricing"
+      },
+      {
+        name: "InVideo AI",
+        category: "shorts",
+        cat_ko: "대본 기반 쇼츠 생성",
+        cat_en: "Script-to-Video AI",
+        price_ko: "Plus / Max 플랜",
+        price_en: "Plus / Max plans",
+        free_ko: "무료 체험 (워터마크)",
+        free_en: "Free tier (watermarked)",
+        watermark_ko: "유료 플랜",
+        watermark_en: "Paid plans",
+        commercial_ko: "유료 플랜",
+        commercial_en: "Paid plans",
+        commercialOk: true,
+        best_ko: "글/대본만 넣으면 쇼츠 완성",
+        best_en: "Prompt to full narrated video",
+        url: "https://invideo.io/pricing"
+      },
+      {
+        name: "ElevenLabs",
+        category: "voice",
+        cat_ko: "AI 음성·더빙",
+        cat_en: "AI Voice & Dubbing",
+        price_ko: "Starter $5 / Creator $22",
+        price_en: "$5/mo Starter · $22 Creator",
+        free_ko: "월 1만 자 (출처 표기)",
+        free_en: "10k chars/mo (with credit)",
+        watermark_ko: "무료 시 출처 표기 의무",
+        watermark_en: "Audio attribution on Free",
+        commercial_ko: "유료 플랜 (Starter+)",
+        commercial_en: "Paid plans (Starter+)",
+        commercialOk: true,
+        best_ko: "가장 자연스러운 유튜브 내레이션",
+        best_en: "Natural YouTube voiceovers",
+        url: "https://try.elevenlabs.io/pvgopd87303p"
+      },
+      {
+        name: "Synthesia",
+        category: "video",
+        cat_ko: "AI 아바타 프레젠터",
+        cat_en: "AI Avatar Video",
+        price_ko: "Starter / Creator",
+        price_en: "Starter / Creator",
+        free_ko: "무료 데모 체험",
+        free_en: "Free demo video",
+        watermark_ko: "유료 플랜",
+        watermark_en: "Paid plans",
+        commercial_ko: "유료 플랜",
+        commercial_en: "Paid plans",
+        commercialOk: true,
+        best_ko: "기업 교육·외국어 안내 영상",
+        best_en: "B2B training & presenter videos",
+        url: "https://www.synthesia.io/pricing"
+      }
+    ];
+
+    let activeCat = "all";
+    const tbody = document.getElementById("toolRows");
+    const searchInput = document.getElementById("searchInput");
+    const slider = document.getElementById("clipSlider");
+    const clipLabel = document.getElementById("clipLabel");
+    const bestMatch = document.getElementById("bestMatch");
+    const bestNote = document.getElementById("bestNote");
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.getElementById("btnKo").classList.toggle("active", lang === "ko");
+      document.getElementById("btnEn").classList.toggle("active", lang === "en");
+      document.documentElement.lang = lang;
+
+      const t = textContent[lang];
+      document.getElementById("badgeText").textContent = t.badge;
+      document.getElementById("heroTitle").textContent = t.heroTitle;
+      document.getElementById("heroLead").textContent = t.heroLead;
+      document.getElementById("calcTitle").textContent = t.calcTitle;
+      document.getElementById("calcDesc").childNodes[0].textContent = t.calcDesc + " ";
+      document.getElementById("calcResultLabel").textContent = t.calcResultLabel;
+      document.getElementById("tabAll").textContent = t.tabAll;
+      document.getElementById("tabVideo").textContent = t.tabVideo;
+      document.getElementById("tabShorts").textContent = t.tabShorts;
+      document.getElementById("tabVoice").textContent = t.tabVoice;
+      document.getElementById("searchInput").placeholder = t.searchPlaceholder;
+      document.getElementById("thTool").textContent = t.thTool;
+      document.getElementById("thPrice").textContent = t.thPrice;
+      document.getElementById("thFree").textContent = t.thFree;
+      document.getElementById("thWatermark").textContent = t.thWatermark;
+      document.getElementById("thCommercial").textContent = t.thCommercial;
+      document.getElementById("thBest").textContent = t.thBest;
+      document.getElementById("thLink").textContent = t.thLink;
+      document.getElementById("faq1Q").textContent = t.faq1Q;
+      document.getElementById("faq1A").textContent = t.faq1A;
+      document.getElementById("faq2Q").textContent = t.faq2Q;
+      document.getElementById("faq2A").textContent = t.faq2A;
+      document.getElementById("faq3Q").textContent = t.faq3Q;
+      document.getElementById("faq3A").textContent = t.faq3A;
+      document.getElementById("footerText").textContent = t.footerText;
+
+      updateSlider();
+      render();
+    }
+
+    function updateSlider() {
+      const n = Number(slider.value);
+      const isKo = currentLang === "ko";
+      clipLabel.textContent = `${n} ${isKo ? "개 / 월" : "clips / month"}`;
+      if (n <= 40) {
+        bestMatch.textContent = isKo ? "Kling AI Standard ($8.80/월)" : "Kling AI Standard ($8.80/mo)";
+        bestNote.textContent = isKo ? "660 크레딧 · 최저가 유료 진입" : "660 credits · Lowest entry price";
+      } else if (n <= 80) {
+        bestMatch.textContent = isKo ? "Runway Standard ($15/월)" : "Runway Standard ($15/mo)";
+        bestNote.textContent = isKo ? "625 크레딧 · 최고 화질 & 상업 권리" : "625 credits · Clean commercial rights";
+      } else {
+        bestMatch.textContent = isKo ? "Higgsfield Plus ($47~$59/월)" : "Higgsfield Plus ($47–$59/mo)";
+        bestNote.textContent = isKo ? "1,200 크레딧 · 여러 모델 통합 사용" : "1,200 credits · Multiple models in one";
+      }
+    }
+
+    function render() {
+      const q = searchInput.value.trim().toLowerCase();
+      const isKo = currentLang === "ko";
+      const filtered = toolsData.filter(t => {
+        const matchCat = activeCat === "all" || t.category === activeCat;
+        const searchTarget = (t.name + " " + (isKo ? t.cat_ko : t.cat_en) + " " + (isKo ? t.best_ko : t.best_en)).toLowerCase();
+        const matchQ = !q || searchTarget.includes(q);
+        return matchCat && matchQ;
+      });
+
+      tbody.innerHTML = filtered.map(t => `
+        <tr>
+          <td><span class="tool-name">${t.name}</span><span class="tool-cat">${isKo ? t.cat_ko : t.cat_en}</span></td>
+          <td>${isKo ? t.price_ko : t.price_en}</td>
+          <td>${isKo ? t.free_ko : t.free_en}</td>
+          <td>${isKo ? t.watermark_ko : t.watermark_en}</td>
+          <td><span class="pill ${t.commercialOk ? "pill-ok" : "pill-warn"}">${isKo ? t.commercial_ko : t.commercial_en}</span></td>
+          <td>${isKo ? t.best_ko : t.best_en}</td>
+          <td><a class="cta" href="${t.url}">${isKo ? "플랜 보기" : "View Plan"}</a></td>
+        </tr>
+      `).join("");
+    }
+
+    document.getElementById("categoryTabs").addEventListener("click", (e) => {
+      if (!e.target.classList.contains("tab")) return;
+      document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+      e.target.classList.add("active");
+      activeCat = e.target.dataset.cat;
+      render();
+    });
+
+    searchInput.addEventListener("input", render);
+    slider.addEventListener("input", updateSlider);
+
+    setLang('en');
+  </script>
+</body>
+</html>
