@@ -165,6 +165,24 @@
     }
 
     .faq { margin-top: 32px; display: grid; gap: 12px; }
+    .guides { margin-top: 34px; }
+    .guides h2 { font-size: clamp(20px, 3vw, 26px); margin: 0 0 6px; }
+    .guides .sub { color: var(--muted); font-size: 13.5px; margin: 0 0 14px; }
+    .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+    .guide-card {
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 17px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .guide-card:hover { border-color: rgba(96, 165, 250, 0.55); }
+    .guide-card h3 { margin: 0 0 6px; font-size: 14.5px; line-height: 1.35; }
+    .guide-card p { margin: 0 0 8px; color: var(--muted); font-size: 12.5px; }
+    .guide-card .more { color: var(--accent-2); font-size: 12px; font-weight: 700; }
+    html[lang="ko"] .lang-en, html[lang="en"] .lang-ko { display: none; }
     .faq-item {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -246,6 +264,28 @@
         <tbody id="toolRows"></tbody>
       </table>
     </div>
+
+    <section class="guides" id="guides">
+      <h2><span class="lang-en">2026 In-Depth Guides</span><span class="lang-ko">2026 심층 비교 가이드</span></h2>
+      <p class="sub"><span class="lang-en">Three guides that go past the table: what each tool is really for, what a usable clip costs after retries, and what you can legally publish.</span><span class="lang-ko">표로는 답할 수 없는 것들 — 툴별 실제 용도, 재시도를 포함한 장면 한 컷의 비용, 합법적으로 게시할 수 있는 범위 — 를 다룬 세 편의 가이드입니다.</span></p>
+      <div class="guide-grid">
+        <a class="guide-card" href="guide-youtube-shorts-ai-2026.html">
+          <h3><span class="lang-en">Best AI Video Generators for YouTube Shorts (2026)</span><span class="lang-ko">2026년 유튜브 쇼츠용 AI 영상 생성 툴 추천</span></h3>
+          <p><span class="lang-en">OpusClip, InVideo AI, ElevenLabs and Higgsfield AI on price, watermarks and commercial rights.</span><span class="lang-ko">OpusClip·InVideo AI·ElevenLabs·Higgsfield AI의 요금·워터마크·상업적 권리 비교.</span></p>
+          <span class="more"><span class="lang-en">Read the guide →</span><span class="lang-ko">가이드 읽기 →</span></span>
+        </a>
+        <a class="guide-card" href="guide-higgsfield-vs-runway-vs-kling-2026.html">
+          <h3><span class="lang-en">Higgsfield vs Runway vs Kling AI (2026)</span><span class="lang-ko">Higgsfield vs Runway vs Kling AI (2026)</span></h3>
+          <p><span class="lang-en">Which engine fits commercial ad production: camera control, credits and client-usable rights.</span><span class="lang-ko">광고 제작에는 무엇이 맞나: 카메라 제어·크레딧·외주에 쓸 수 있는 권리.</span></p>
+          <span class="more"><span class="lang-en">Read the guide →</span><span class="lang-ko">가이드 읽기 →</span></span>
+        </a>
+        <a class="guide-card" href="guide-elevenlabs-vs-invideo-2026.html">
+          <h3><span class="lang-en">ElevenLabs vs InVideo AI (2026)</span><span class="lang-ko">ElevenLabs vs InVideo AI (2026)</span></h3>
+          <p><span class="lang-en">Faceless narration versus script-to-video: voice quality, speed, attribution and monthly cost.</span><span class="lang-ko">얼굴 없는 내레이션 vs 대본→영상: 음성 품질·속도·출처 표기·월 비용.</span></p>
+          <span class="more"><span class="lang-en">Read the guide →</span><span class="lang-ko">가이드 읽기 →</span></span>
+        </a>
+      </div>
+    </section>
 
     <section class="faq">
       <div class="faq-item">
@@ -402,7 +442,7 @@
         commercialOk: true,
         best_ko: "긴 유튜브 영상 → 쇼츠 자동 제작",
         best_en: "Long video → Shorts/Reels",
-        url: "https://www.opus.pro/pricing"
+        url: "https://opus.pro/?via=hakhyoun"
       },
       {
         name: "InVideo AI",
@@ -420,7 +460,7 @@
         commercialOk: true,
         best_ko: "글/대본만 넣으면 쇼츠 완성",
         best_en: "Prompt to full narrated video",
-        url: "https://invideo.io/pricing"
+        url: "https://invideo.sjv.io/NGrG6P"
       },
       {
         name: "ElevenLabs",
@@ -470,6 +510,7 @@
 
     function setLang(lang) {
       currentLang = lang;
+      try { localStorage.setItem('avtLang', lang); } catch (e) {}
       document.getElementById("btnKo").classList.toggle("active", lang === "ko");
       document.getElementById("btnEn").classList.toggle("active", lang === "en");
       document.documentElement.lang = lang;
@@ -555,7 +596,9 @@
     searchInput.addEventListener("input", render);
     slider.addEventListener("input", updateSlider);
 
-    setLang('en');
+    let startLang = 'en';
+    try { startLang = localStorage.getItem('avtLang') || 'en'; } catch (e) {}
+    setLang(startLang === 'ko' ? 'ko' : 'en');
   </script>
 </body>
 </html>
