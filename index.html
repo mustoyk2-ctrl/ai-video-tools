@@ -96,6 +96,33 @@
     }
     .calc-result strong { display: block; color: var(--accent-2); font-size: 16px; }
 
+    .deal-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.16), rgba(59, 130, 246, 0.16));
+      border: 1px solid rgba(110, 231, 183, 0.45);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin: 16px 0 6px;
+    }
+    .deal-banner-text { font-size: 14px; line-height: 1.45; }
+    .deal-banner-text strong { color: var(--accent); }
+    .deal-banner-cta {
+      display: inline-block;
+      background: var(--accent);
+      color: #062016;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 9px 16px;
+      border-radius: 9px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .deal-banner-cta:hover { opacity: 0.92; }
+
     .controls {
       display: flex;
       flex-wrap: wrap;
@@ -221,6 +248,17 @@
         Side-by-side comparison of real 2026 pricing, free-plan watermark rules, and commercial rights for YouTube Shorts, Reels, and client video production.
       </p>
     </header>
+
+    <div class="deal-banner">
+      <div class="deal-banner-text">
+        <span class="lang-en"><strong>🎁 Holiday Sale (Through Dec 31):</strong> InVideo AI <strong>50% OFF</strong> all annual plans — discount applies automatically via partner link, no code needed.</span>
+        <span class="lang-ko"><strong>🎁 연말 특가 연장 (~12/31):</strong> InVideo AI 연간 플랜 전체 <strong>50% 할인</strong> — 아래 링크 접속 시 자동 적용 (할인코드 불필요).</span>
+      </div>
+      <a class="deal-banner-cta" href="https://invideo.sjv.io/NGrG6P" rel="sponsored noopener" target="_blank">
+        <span class="lang-en">Claim 50% OFF →</span>
+        <span class="lang-ko">50% 할인 받기 →</span>
+      </a>
+    </div>
 
     <div class="calc-box">
       <div>
@@ -449,8 +487,8 @@
         category: "shorts",
         cat_ko: "대본 기반 쇼츠 생성",
         cat_en: "Script-to-Video AI",
-        price_ko: "Plus / Max 플랜",
-        price_en: "Plus / Max plans",
+        price_ko: "Plus / Max (연간 50% 할인중)",
+        price_en: "Plus / Max (50% OFF Annual)",
         free_ko: "무료 체험 (워터마크)",
         free_en: "Free tier (watermarked)",
         watermark_ko: "유료 플랜",
