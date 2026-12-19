@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>루틴픽셀 (RoutinePixel) — 고객지원 / Support</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --text: #1F2328;
+      --muted: #5C636A;
+      --accent: #39B56A;
+      --border: #E6E0D6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    h2 { margin: 22px 0 8px; font-size: 17px; }
+    .meta { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
+    .faq-q { font-weight: 700; margin: 14px 0 4px; }
+    .faq-a { margin: 0 0 10px; color: #3A3F45; }
+    .lang-toggle { margin-bottom: 16px; }
+    .lang-toggle button {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      margin-right: 6px;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .hidden { display: none; }
+    a { color: #1F7A44; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="lang-toggle">
+      <button id="btn-ko" class="active" onclick="setLang('ko')">한국어</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <div id="sec-ko" class="card">
+      <h1>루틴픽셀 (RoutinePixel) 고객지원</h1>
+      <p class="meta">초간단 단식 · 루틴 365일 픽셀 달력</p>
+
+      <h2>문의하기</h2>
+      <p>버그 제보, 기능 제안, 기타 문의는 아래 이메일로 보내 주세요. 영업일 기준 1~2일 내에 답변드립니다.</p>
+      <p>이메일: <a href="mailto:mustoyk2@gmail.com">mustoyk2@gmail.com</a></p>
+
+      <h2>자주 묻는 질문 (FAQ)</h2>
+      <p class="faq-q">Q. 회원가입이나 로그인이 필요한가요?</p>
+      <p class="faq-a">아니요. 별도 가입 없이 바로 사용할 수 있으며, 모든 기록은 기기 내부에만 안전하게 저장됩니다.</p>
+
+      <p class="faq-q">Q. 기기를 바꾸면 기록을 옮길 수 있나요?</p>
+      <p class="faq-a"><strong>설정 &gt; 데이터 백업/복원</strong>에서 JSON 형식으로 복사해 메모나 메신저에 저장한 뒤, 새 기기에서 붙여넣으면 그대로 복원됩니다.</p>
+
+      <p class="faq-q">Q. 기록을 모두 지우고 싶어요.</p>
+      <p class="faq-a"><strong>설정 &gt; 데이터 초기화</strong>를 누르시거나 앱을 삭제하시면 기기에서 모든 데이터가 즉시 삭제됩니다.</p>
+
+      <p class="faq-q">Q. 개인정보 처리방침은 어디서 보나요?</p>
+      <p class="faq-a"><a href="privacy-policy.html">개인정보 처리방침 보기</a></p>
+    </div>
+
+    <div id="sec-en" class="card hidden">
+      <h1>RoutinePixel Support</h1>
+      <p class="meta">Simple Fasting &amp; 365-Day Habit Pixel Calendar</p>
+
+      <h2>Contact</h2>
+      <p>For bug reports, feature requests, or questions, please email us. We typically respond within 1–2 business days.</p>
+      <p>Email: <a href="mailto:mustoyk2@gmail.com">mustoyk2@gmail.com</a></p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p class="faq-q">Q. Do I need an account or login?</p>
+      <p class="faq-a">No. RoutinePixel works offline without any account. All data is stored locally on your device.</p>
+
+      <p class="faq-q">Q. How do I transfer data to a new phone?</p>
+      <p class="faq-a">Go to <strong>Settings &gt; Backup &amp; Restore</strong>, copy your JSON backup, and paste it on your new device.</p>
+
+      <p class="faq-q">Q. How do I delete my data?</p>
+      <p class="faq-a">Use <strong>Settings &gt; Reset Data</strong> or uninstall the app to permanently remove all local data.</p>
+
+      <p class="faq-q">Q. Where is the Privacy Policy?</p>
+      <p class="faq-a"><a href="privacy-policy.html">View Privacy Policy</a></p>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('sec-ko').classList.toggle('hidden', lang !== 'ko');
+      document.getElementById('sec-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
