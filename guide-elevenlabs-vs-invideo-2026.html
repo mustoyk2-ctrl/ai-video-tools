@@ -345,6 +345,83 @@
       .top-bar { align-items: flex-start; }
     }
 
+    /* The 15-Second AI Commercial Playbook — promo card */
+    .pb-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 232px minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: center;
+      margin: 26px 0 4px;
+      padding: 24px 26px;
+      border-radius: 18px;
+      border: 1px solid rgba(110, 231, 183, 0.36);
+      background:
+        radial-gradient(130% 170% at 0% 0%, rgba(110, 231, 183, 0.13), transparent 48%),
+        radial-gradient(120% 160% at 100% 100%, rgba(96, 165, 250, 0.16), transparent 52%),
+        linear-gradient(135deg, var(--surface), var(--surface-2));
+      box-shadow: 0 20px 44px rgba(2, 6, 23, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+    .pb-cover {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      line-height: 0;
+    }
+    .pb-cover img { display: block; width: 100%; height: auto; }
+    .pb-copy { min-width: 0; }
+    .pb-kicker {
+      display: inline-block;
+      margin-bottom: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .pb-title {
+      margin: 0 0 8px;
+      font-size: clamp(18px, 2.3vw, 23px);
+      line-height: 1.28;
+      letter-spacing: -0.01em;
+    }
+    .pb-sub {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.55;
+    }
+    .pb-meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .pb-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #05131f;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 10px 26px rgba(96, 165, 250, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+    }
+    .pb-cta:hover { transform: translateY(-1px); box-shadow: 0 14px 30px rgba(96, 165, 250, 0.36); filter: saturate(1.08); }
+    .pb-cta:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    @media (max-width: 900px) {
+      .pb-card { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 20px; }
+      .pb-cover { max-width: 340px; }
+      .pb-cta { width: 100%; padding: 13px 18px; }
+    }
+
   </style>
   <script type="application/ld+json">
 {
@@ -468,6 +545,19 @@
     <section class="faq">
       <h2><span class="en">Frequently asked questions</span><span class="ko">자주 묻는 질문</span></h2>
       <div class="faq-list"><div class="faq-item"><h3><span class="en">Is ElevenLabs or InVideo AI better for a faceless YouTube channel?</span><span class="ko">얼굴 없는 유튜브 채널에는 ElevenLabs와 InVideo AI 중 무엇이 좋나요?</span></h3><p><span class="en">They solve different problems. ElevenLabs makes the narration that carries the channel; InVideo assembles script, voice and visuals into a video. A channel that must sound distinctive starts with ElevenLabs at $5/month; one that must publish daily starts with InVideo at $28/month.</span><span class="ko">해결하는 문제가 다릅니다. ElevenLabs는 채널을 이끄는 내레이션을 만들고, InVideo는 대본·음성·화면을 영상으로 조립합니다. 차별화된 소리가 중요하면 월 $5 ElevenLabs부터, 매일 게시가 중요하면 월 $28 InVideo부터 시작하세요.</span></p></div><div class="faq-item"><h3><span class="en">Can I use the ElevenLabs free plan on YouTube?</span><span class="ko">ElevenLabs 무료 플랜으로 유튜브에 올려도 되나요?</span></h3><p><span class="en">You can publish, but the free plan requires attribution (“Voice by ElevenLabs”) and does not grant commercial use. For a monetised channel, spend the $5 on Starter — it removes the requirement and licenses commercial use.</span><span class="ko">게시는 가능하지만 무료 플랜은 “Voice by ElevenLabs” 출처 표기를 요구하고 상업적 이용을 허락하지 않습니다. 수익화 채널이라면 월 $5 Starter를 쓰세요. 표기 의무가 없어지고 상업적 이용이 허락됩니다.</span></p></div><div class="faq-item"><h3><span class="en">Does InVideo AI watermark exports?</span><span class="ko">InVideo AI는 내보내기에 워터마크를 넣나요?</span></h3><p><span class="en">On free plans, yes. The watermark is removed on paid plans, which is also when commercial use is granted. Check the export settings before you send anything to a client.</span><span class="ko">무료 플랜은 그렇습니다. 유료 플랜에서 워터마크가 제거되고, 그때 상업적 이용도 허락됩니다. 클라이언트에게 보내기 전에 내보내기 설정을 확인하세요.</span></p></div><div class="faq-item"><h3><span class="en">How many videos a month can I make for $5?</span><span class="ko">월 $5로 영상 몇 편을 만들 수 있나요?</span></h3><p><span class="en">ElevenLabs Starter is sized for several short videos a week, not daily long-form. Eight to twelve five-minute videos run roughly 5,600–8,400 characters of narration, comfortably inside Starter, and beyond the free tier once you add retakes.</span><span class="ko">ElevenLabs Starter는 주 몇 편의 짧은 영상에 맞는 규모이고, 매일 롱폼에는 부족합니다. 5분 영상 8~12편이 내레이션 약 5,600~8,400자로 Starter 범위 안이지만, 재녹음을 더하면 무료 플랜으로는 어렵습니다.</span></p></div><div class="faq-item"><h3><span class="en">Will YouTube demonetise videos made with these tools?</span><span class="ko">이 툴로 만든 영상이 유튜브 수익화에서 거절될 수 있나요?</span></h3><p><span class="en">Only if the result is repetitious, mass-produced content with little original value. Add your own script, commentary, structure and footage, vary the format between videos, and disclose realistic synthetic media where required.</span><span class="ko">독창적 가치가 거의 없는 반복적 대량 생산 콘텐츠일 때만 그렇습니다. 직접 쓴 대본과 해설, 구성, 촬영분을 더하고, 영상마다 형식을 바꾸고, 요구되는 경우 합성 미디어임을 밝히세요.</span></p></div></div>
+    </section>
+
+    <section class="pb-card" aria-labelledby="pbTitle">
+      <div class="pb-cover">
+        <img src="playbook-cover.jpg" alt="" width="640" height="360" loading="lazy" />
+      </div>
+      <div class="pb-copy">
+        <span class="pb-kicker"><span class="en">New release · From the director's desk</span><span class="ko">신간 · 광고감독의 현장 노트</span></span>
+        <h2 class="pb-title" id="pbTitle"><span class="en">The 15-Second AI Commercial Playbook — $19</span><span class="ko">15초 AI 광고 플레이북 — $19</span></h2>
+        <p class="pb-sub"><span class="en">30 ready-to-shoot 15-second ad boards (4-Beat formula, lens &amp; lighting notes, Kling / Higgsfield / Seedance prompts) by a 39-year commercial director.</span><span class="ko">광고 경력 39년 광고감독이 직접 쓴 30편의 15초 광고 콘티 (4비트 공식, 렌즈·조명 노트, Kling / Higgsfield / Seedance 프롬프트).</span></p>
+        <p class="pb-meta"><span class="en">50-page PDF + Offline 1-Click HTML Prompt Library · One-time purchase · Instant download</span><span class="ko">50페이지 PDF + 오프라인 원클릭 HTML 프롬프트 라이브러리 · 1회 구매 · 즉시 다운로드</span></p>
+      </div>
+      <a class="pb-cta" href="https://mustoyk.gumroad.com/l/ai-commercial-playbook" target="_blank" rel="noopener"><span class="en">Get the Playbook ($19) →</span><span class="ko">플레이북 받기 ($19) →</span></a>
     </section>
 
     <div class="foot-nav">

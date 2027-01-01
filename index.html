@@ -230,6 +230,83 @@
       .calc-result { text-align: left; }
       .search { max-width: 100%; }
     }
+
+    /* The 15-Second AI Commercial Playbook — promo card */
+    .pb-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 232px minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: center;
+      margin: 26px 0 4px;
+      padding: 24px 26px;
+      border-radius: 18px;
+      border: 1px solid rgba(110, 231, 183, 0.36);
+      background:
+        radial-gradient(130% 170% at 0% 0%, rgba(110, 231, 183, 0.13), transparent 48%),
+        radial-gradient(120% 160% at 100% 100%, rgba(96, 165, 250, 0.16), transparent 52%),
+        linear-gradient(135deg, var(--surface), var(--surface-2));
+      box-shadow: 0 20px 44px rgba(2, 6, 23, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+    .pb-cover {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      line-height: 0;
+    }
+    .pb-cover img { display: block; width: 100%; height: auto; }
+    .pb-copy { min-width: 0; }
+    .pb-kicker {
+      display: inline-block;
+      margin-bottom: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .pb-title {
+      margin: 0 0 8px;
+      font-size: clamp(18px, 2.3vw, 23px);
+      line-height: 1.28;
+      letter-spacing: -0.01em;
+    }
+    .pb-sub {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.55;
+    }
+    .pb-meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .pb-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #05131f;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 10px 26px rgba(96, 165, 250, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+    }
+    .pb-cta:hover { transform: translateY(-1px); box-shadow: 0 14px 30px rgba(96, 165, 250, 0.36); filter: saturate(1.08); }
+    .pb-cta:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    @media (max-width: 900px) {
+      .pb-card { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 20px; }
+      .pb-cover { max-width: 340px; }
+      .pb-cta { width: 100%; padding: 13px 18px; }
+    }
   </style>
 </head>
 <body>
@@ -302,6 +379,19 @@
         <tbody id="toolRows"></tbody>
       </table>
     </div>
+
+    <section class="pb-card" aria-labelledby="pbTitle">
+      <div class="pb-cover">
+        <img src="playbook-cover.jpg" alt="" width="640" height="360" loading="lazy" />
+      </div>
+      <div class="pb-copy">
+        <span class="pb-kicker"><span class="lang-en">New release · From the director's desk</span><span class="lang-ko">신간 · 광고감독의 현장 노트</span></span>
+        <h2 class="pb-title" id="pbTitle"><span class="lang-en">The 15-Second AI Commercial Playbook — $19</span><span class="lang-ko">15초 AI 광고 플레이북 — $19</span></h2>
+        <p class="pb-sub"><span class="lang-en">30 ready-to-shoot 15-second ad boards (4-Beat formula, lens &amp; lighting notes, Kling / Higgsfield / Seedance prompts) by a 39-year commercial director.</span><span class="lang-ko">광고 경력 39년 광고감독이 직접 쓴 30편의 15초 광고 콘티 (4비트 공식, 렌즈·조명 노트, Kling / Higgsfield / Seedance 프롬프트).</span></p>
+        <p class="pb-meta"><span class="lang-en">50-page PDF + Offline 1-Click HTML Prompt Library · One-time purchase · Instant download</span><span class="lang-ko">50페이지 PDF + 오프라인 원클릭 HTML 프롬프트 라이브러리 · 1회 구매 · 즉시 다운로드</span></p>
+      </div>
+      <a class="pb-cta" href="https://mustoyk.gumroad.com/l/ai-commercial-playbook" target="_blank" rel="noopener"><span class="lang-en">Get the Playbook ($19) →</span><span class="lang-ko">플레이북 받기 ($19) →</span></a>
+    </section>
 
     <section class="guides" id="guides">
       <h2><span class="lang-en">2026 In-Depth Guides</span><span class="lang-ko">2026 심층 비교 가이드</span></h2>
